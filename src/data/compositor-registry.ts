@@ -146,6 +146,12 @@ const compositorRegistryUnsorted: CompositorRegistryItem[] = [
         name: 'flakewm',
         info: require('./compositors/flakewm.json'),
     },
+    {
+        id: 'domicile',
+        name: 'Domicile',
+        icon: 'domicile',
+        info: require('./compositors/domicile.json'),
+    },
 ]
 
 export const compositorRegistry: CompositorRegistryItem[] =
