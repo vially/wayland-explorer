@@ -52,7 +52,7 @@ const CompositorHeader: React.FC<{ compositor: CompositorRegistryItem }> = ({
                 <img
                     alt={compositor.name}
                     src={`/protocols/logos/${compositor.icon}.svg`}
-                    className="dark:invert h-5 inline"
+                    className="dark:invert h-5 max-w-none inline"
                 />
             )}
         </td>
