@@ -1,6 +1,6 @@
 {
-  "generationTimestamp": 1777188705477,
-  "version": "26.04",
+  "generationTimestamp": 1798458914553,
+  "version": "26.12",
   "globals": [
     {
       "interface": "ext_background_effect_manager_v1",
@@ -11,12 +11,24 @@
       "version": 1
     },
     {
+      "interface": "ext_foreign_toplevel_image_capture_source_manager_v1",
+      "version": 1
+    },
+    {
       "interface": "ext_foreign_toplevel_list_v1",
       "version": 1
     },
     {
       "interface": "ext_idle_notifier_v1",
       "version": 2
+    },
+    {
+      "interface": "ext_image_copy_capture_manager_v1",
+      "version": 1
+    },
+    {
+      "interface": "ext_output_image_capture_source_manager_v1",
+      "version": 1
     },
     {
       "interface": "ext_session_lock_manager_v1",
@@ -52,7 +64,7 @@
     },
     {
       "interface": "wl_seat",
-      "version": 9
+      "version": 10
     },
     {
       "interface": "wl_shm",
@@ -71,11 +83,11 @@
       "version": 1
     },
     {
-      "interface": "wp_drm_lease_device_v1",
+      "interface": "wp_fractional_scale_manager_v1",
       "version": 1
     },
     {
-      "interface": "wp_fractional_scale_manager_v1",
+      "interface": "wp_pointer_warp_v1",
       "version": 1
     },
     {
@@ -97,6 +109,10 @@
     {
       "interface": "xdg_wm_base",
       "version": 7
+    },
+    {
+      "interface": "xx_hotkey_manager_v1",
+      "version": 1
     },
     {
       "interface": "zwlr_data_control_manager_v1",
@@ -140,7 +156,7 @@
     },
     {
       "interface": "zwp_linux_dmabuf_v1",
-      "version": 5
+      "version": 6
     },
     {
       "interface": "zwp_pointer_constraints_v1",
@@ -172,7 +188,7 @@
     },
     {
       "interface": "zxdg_decoration_manager_v1",
-      "version": 1
+      "version": 2
     },
     {
       "interface": "zxdg_exporter_v2",
