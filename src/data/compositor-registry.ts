@@ -60,6 +60,12 @@ const compositorRegistryUnsorted: CompositorRegistryItem[] = [
         info: require('./compositors/niri.json'),
     },
     {
+        id: 'domicile',
+        name: 'Domicile',
+        icon: 'domicile',
+        info: require('./compositors/domicile.json'),
+    },
+    {
         id: 'weston',
         name: 'Weston',
         icon: 'weston',

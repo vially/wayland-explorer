@@ -1838,6 +1838,15 @@ const protocols: WaylandProtocolRegistryItem[] = [
         externalUrl:
             'https://git.sr.ht/~shrub900/neuswc/tree/main/item/protocol/swc-select.xml',
     },
+    {
+        id: 'domicile-anchor-v1',
+        name: 'Domicile anchor',
+        source: WaylandProtocolSource.External,
+        stability: WaylandProtocolStability.Unstable,
+        protocol: require('./protocols/domicile-anchor-v1.json'),
+        externalUrl:
+            'https://github.com/cprussin/domicile/blob/6158698c1501b93c6d9d0dedb0e840b6018c49c2/platform/core/compositor/protocols/domicile-anchor-v1.xml',
+    },
 ]
 
 class WaylandProtocolRegistry {
